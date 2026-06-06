@@ -1,0 +1,20 @@
+[project]
+name = "studycard"
+version = "0.1.0"
+description = "Terminal flashcard study tool with SM-2 spaced repetition"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic",
+    "fsrs>=6.3.1",
+    "rich",
+    "terminaltexteffects>=0.15.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

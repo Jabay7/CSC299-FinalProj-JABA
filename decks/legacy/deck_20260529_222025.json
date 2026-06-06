@@ -1,0 +1,6 @@
+[
+  {
+    "question": "What is 5. Sorting AlgorithmsBubble Sort?",
+    "answer": "Swaps adjacent elements if they are in the wrong order. Time: \\(O(N^2)\\).Merge Sort: Divide and conquer. Recursively splits array in half, sorts, and merges. Time: \\(O(N \\log N)\\).Quick Sort: Divide and conquer. Selects a \"pivot\" and partitions the array around it. Time: \\(O(N \\log N)\\) average"
+  }
+]

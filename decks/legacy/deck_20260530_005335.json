@@ -1,0 +1,598 @@
+[
+  {
+    "question": "[Data Structure] What is A data structure?",
+    "answer": "a way to organize and store data so a program can use it efficiently. Different data structures are better for different jobs"
+  },
+  {
+    "question": "[Data Structure] Fill in the blank: A data structure is a way to organize and store data so a program can use it _____.",
+    "answer": "efficiently"
+  },
+  {
+    "question": "[Algorithm] What is An algorithm?",
+    "answer": "a step-by-step process used to solve a problem"
+  },
+  {
+    "question": "[Algorithm] Fill in the blank: An algorithm is a _____ process used to solve a problem.",
+    "answer": "step-by-step"
+  },
+  {
+    "question": "[Efficiency] What is Efficiency?",
+    "answer": "how fast an algorithm runs and how much memory it uses"
+  },
+  {
+    "question": "[Big-O Notation] What is Big-O?",
+    "answer": "how an algorithm grows as the input size gets bigger. It does not usually tell the exact time. It tells the general growth pattern"
+  },
+  {
+    "question": "[Big-O Notation] Fill in the blank: It does not _____ tell the exact time.",
+    "answer": "usually"
+  },
+  {
+    "question": "[Big-O Notation] Fill in the blank: It tells the _____ growth pattern.",
+    "answer": "general"
+  },
+  {
+    "question": "[O(1) Constant Time] Fill in the blank: The _____ takes the same amount of time no matter how much data there is.",
+    "answer": "operation"
+  },
+  {
+    "question": "[O(n) Linear Time] Fill in the blank: The _____ grows at the same rate as the input size.",
+    "answer": "runtime"
+  },
+  {
+    "question": "[O(n) Linear Time] Fill in the blank: If there are more items, the _____ takes more time.",
+    "answer": "algorithm"
+  },
+  {
+    "question": "[O(log n) Logarithmic Time] Fill in the blank: The _____ cuts the problem down each step.",
+    "answer": "algorithm"
+  },
+  {
+    "question": "[O(n log n) Linearithmic Time] What is This is common in efficient sorting algorithms. Example?",
+    "answer": "merge sort"
+  },
+  {
+    "question": "[O(n log n) Linearithmic Time] Fill in the blank: This is common in efficient sorting _____.",
+    "answer": "algorithms"
+  },
+  {
+    "question": "[O(n\u00b2) Quadratic Time] Fill in the blank: The _____ grows very fast because of nested loops.",
+    "answer": "runtime"
+  },
+  {
+    "question": "[Array] Fill in the blank: An array _____ items in order.",
+    "answer": "stores"
+  },
+  {
+    "question": "[Array Index] What is An index?",
+    "answer": "the position of an item in an array. In Java, indexing starts at 0. The last index is always length minus 1"
+  },
+  {
+    "question": "[Array Index] Fill in the blank: An index is the _____ of an item in an array.",
+    "answer": "position"
+  },
+  {
+    "question": "[Array Index] Fill in the blank: In Java, _____ starts at 0.",
+    "answer": "indexing"
+  },
+  {
+    "question": "[Array Index] Fill in the blank: The last index is _____ length minus 1.",
+    "answer": "always"
+  },
+  {
+    "question": "[Array Strength] What is Arrays?",
+    "answer": "fast when you know the index of the item you want"
+  },
+  {
+    "question": "[Array Weakness] What is Arrays?",
+    "answer": "not flexible because their size is fixed"
+  },
+  {
+    "question": "[ArrayList] What is An ArrayList?",
+    "answer": "like an array, but it can grow and shrink. It is useful when you do not know how many items you will need"
+  },
+  {
+    "question": "[ArrayList] Fill in the blank: An _____ is like an array, but it can grow and shrink.",
+    "answer": "ArrayList"
+  },
+  {
+    "question": "[ArrayList] Fill in the blank: It is _____ when you do not know how many items you will need.",
+    "answer": "useful"
+  },
+  {
+    "question": "[ArrayList Strength] What is ArrayLists?",
+    "answer": "good for storing a list of items when the size may change"
+  },
+  {
+    "question": "[Linked List] What is A linked list?",
+    "answer": "made of nodes. Each node stores data and a reference to another node"
+  },
+  {
+    "question": "[Linked List] Fill in the blank: A _____ list is made of nodes.",
+    "answer": "linked"
+  },
+  {
+    "question": "[Node] What is A node?",
+    "answer": "one piece of a linked list. It usually stores data and a link to the next node"
+  },
+  {
+    "question": "[Node] Fill in the blank: A node is one piece of a _____ list.",
+    "answer": "linked"
+  },
+  {
+    "question": "[Node] Fill in the blank: It _____ stores data and a link to the next node.",
+    "answer": "usually"
+  },
+  {
+    "question": "[Head] What is The head?",
+    "answer": "the first node in a linked list"
+  },
+  {
+    "question": "[Head] Fill in the blank: The head is the first node in a _____ list.",
+    "answer": "linked"
+  },
+  {
+    "question": "[Tail] What is The tail?",
+    "answer": "the last node in a linked list"
+  },
+  {
+    "question": "[Tail] Fill in the blank: The tail is the last node in a _____ list.",
+    "answer": "linked"
+  },
+  {
+    "question": "[Singly Linked List] Fill in the blank: A _____ linked list has nodes that only point to the next node.",
+    "answer": "singly"
+  },
+  {
+    "question": "[Doubly Linked List] Fill in the blank: A doubly linked list has nodes that point to both the _____ node and the next node.",
+    "answer": "previous"
+  },
+  {
+    "question": "[Circular Linked List] What is A circular linked list?",
+    "answer": "a linked list where the last node points back to the first node"
+  },
+  {
+    "question": "[Circular Linked List] Fill in the blank: A _____ linked list is a linked list where the last node points back to the first node.",
+    "answer": "circular"
+  },
+  {
+    "question": "[Linked List Strength] What is Linked lists?",
+    "answer": "good for adding and removing nodes when you already know where the change should happen"
+  },
+  {
+    "question": "[Linked List Weakness] What is Linked lists?",
+    "answer": "slower for searching because you usually have to start at the head and move one node at a time"
+  },
+  {
+    "question": "[Stack] What is A stack?",
+    "answer": "a data structure where the last item added is the first item removed"
+  },
+  {
+    "question": "[Stack] Fill in the blank: A stack is a data _____ where the last item added is the first item removed.",
+    "answer": "structure"
+  },
+  {
+    "question": "[Lifo:] What is LIFO?",
+    "answer": "Last In, First Out. This is how a stack works"
+  },
+  {
+    "question": "[Stack Example] Fill in the blank: The last plate placed on top is the first plate _____.",
+    "answer": "removed"
+  },
+  {
+    "question": "[Push] What is Push?",
+    "answer": "to add an item to the top of a stack"
+  },
+  {
+    "question": "[Pop] What is Pop?",
+    "answer": "to remove and return the top item from a stack"
+  },
+  {
+    "question": "[Peek] What is Peek?",
+    "answer": "to look at the top item without removing it"
+  },
+  {
+    "question": "[Stack Uses] What is Stacks?",
+    "answer": "used for undo buttons, browser back buttons, recursion, and checking matching parentheses"
+  },
+  {
+    "question": "[Queue] What is A queue?",
+    "answer": "a data structure where the first item added is the first item removed"
+  },
+  {
+    "question": "[Queue] Fill in the blank: A queue is a data _____ where the first item added is the first item removed.",
+    "answer": "structure"
+  },
+  {
+    "question": "[Fifo:] What is FIFO?",
+    "answer": "First In, First Out. This is how a queue works"
+  },
+  {
+    "question": "[Queue Example] Fill in the blank: The first _____ in line is the first person served.",
+    "answer": "person"
+  },
+  {
+    "question": "[Enqueue] What is Enqueue?",
+    "answer": "to add an item to the back of a queue"
+  },
+  {
+    "question": "[Dequeue] What is Dequeue?",
+    "answer": "to remove an item from the front of a queue"
+  },
+  {
+    "question": "[Queue Uses] What is Queues?",
+    "answer": "used for waiting lines, scheduling tasks, printers, and processing requests in order"
+  },
+  {
+    "question": "[Priority Queue] Fill in the blank: A _____ queue removes items based on priority instead of arrival order.",
+    "answer": "priority"
+  },
+  {
+    "question": "[Priority Queue Example] Fill in the blank: The most _____ patient may be helped before someone who arrived earlier.",
+    "answer": "serious"
+  },
+  {
+    "question": "[Heap] What is A heap?",
+    "answer": "a tree-based data structure often used to implement a priority queue"
+  },
+  {
+    "question": "[Heap] Fill in the blank: A heap is a _____ data structure often used to implement a priority queue.",
+    "answer": "tree-based"
+  },
+  {
+    "question": "[Recursion] What is Recursion?",
+    "answer": "when a method calls itself to solve a smaller version of the same problem"
+  },
+  {
+    "question": "[Base Case] What is The base case?",
+    "answer": "the stopping point in recursion. Without a base case, recursion can continue forever"
+  },
+  {
+    "question": "[Base Case] Fill in the blank: The base case is the stopping point in _____.",
+    "answer": "recursion"
+  },
+  {
+    "question": "[Recursive Case] What is The recursive case?",
+    "answer": "the part where the method calls itself again with a smaller problem"
+  },
+  {
+    "question": "[Recursive Case] Fill in the blank: The _____ case is the part where the method calls itself again with a smaller problem.",
+    "answer": "recursive"
+  },
+  {
+    "question": "[Stack Overflow] Fill in the blank: A stack overflow can happen when _____ goes too deep or has no correct base case.",
+    "answer": "recursion"
+  },
+  {
+    "question": "[Linear Search Big-O] What is Linear search?",
+    "answer": "O(n) because it may need to check every item"
+  },
+  {
+    "question": "[Binary Search Requirement] What is Binary search only works if the data?",
+    "answer": "sorted"
+  },
+  {
+    "question": "[Binary Search Big-O] What is Binary search?",
+    "answer": "O(log n)"
+  },
+  {
+    "question": "[Sorting] What is Sorting?",
+    "answer": "arranging data in a specific order, such as smallest to largest or alphabetical order"
+  },
+  {
+    "question": "[Bubble Sort Big-O] What is Bubble sort?",
+    "answer": "O(n\u00b2)"
+  },
+  {
+    "question": "[Selection Sort Big-O] What is Selection sort?",
+    "answer": "O(n\u00b2)"
+  },
+  {
+    "question": "[Insertion Sort Big-O] What is Insertion sort?",
+    "answer": "O(n\u00b2) in the worst case"
+  },
+  {
+    "question": "[Merge Sort Big-O] What is Merge sort?",
+    "answer": "O(n log n)"
+  },
+  {
+    "question": "[Tree] What is A tree?",
+    "answer": "a data structure made of nodes connected in parent-child relationships"
+  },
+  {
+    "question": "[Tree] Fill in the blank: A tree is a data structure made of nodes connected in parent-child _____.",
+    "answer": "relationships"
+  },
+  {
+    "question": "[Root] What is The root?",
+    "answer": "the top node of a tree"
+  },
+  {
+    "question": "[Parent] What is A parent?",
+    "answer": "a node that has child nodes connected below it"
+  },
+  {
+    "question": "[Parent] Fill in the blank: A parent is a node that has child nodes _____ below it.",
+    "answer": "connected"
+  },
+  {
+    "question": "[Child] What is A child?",
+    "answer": "a node connected below another node"
+  },
+  {
+    "question": "[Child] Fill in the blank: A child is a node _____ below another node.",
+    "answer": "connected"
+  },
+  {
+    "question": "[Leaf] What is A leaf?",
+    "answer": "a node with no children"
+  },
+  {
+    "question": "[Leaf] Fill in the blank: A leaf is a node with no _____.",
+    "answer": "children"
+  },
+  {
+    "question": "[Height of a Tree] What is The height of a tree?",
+    "answer": "the longest path from the root to a leaf"
+  },
+  {
+    "question": "[Height of a Tree] Fill in the blank: The height of a tree is the _____ path from the root to a leaf.",
+    "answer": "longest"
+  },
+  {
+    "question": "[Binary Tree] What is A binary tree?",
+    "answer": "a tree where each node has at most two children"
+  },
+  {
+    "question": "[Binary Tree] Fill in the blank: A binary tree is a tree where each node has at most two _____.",
+    "answer": "children"
+  },
+  {
+    "question": "[Binary Search Tree] What is A binary search tree?",
+    "answer": "a binary tree where smaller values go to the left and larger values go to the right"
+  },
+  {
+    "question": "[Binary Search Tree] Fill in the blank: A binary search tree is a binary tree where _____ values go to the left and larger values go to the right.",
+    "answer": "smaller"
+  },
+  {
+    "question": "[BST Search] What is Searching a balanced binary search tree?",
+    "answer": "usually O(log n). Searching a badly unbalanced tree can be O(n)"
+  },
+  {
+    "question": "[HashMap] Fill in the blank: A _____ stores data as key-value pairs.",
+    "answer": "HashMap"
+  },
+  {
+    "question": "[Key-Value Pair] Fill in the blank: A _____ pair connects one key to one value.",
+    "answer": "key-value"
+  },
+  {
+    "question": "[Hash Function] Fill in the blank: A hash _____ converts a key into a location where the value can be stored or found.",
+    "answer": "function"
+  },
+  {
+    "question": "[HashMap Strength] What is HashMaps?",
+    "answer": "very fast for finding values when you know the key"
+  },
+  {
+    "question": "[HashMap Big-O] What is Getting or adding a value in a HashMap?",
+    "answer": "usually O(1) on average"
+  },
+  {
+    "question": "[Collision] Fill in the blank: A _____ happens when two keys map to the same location.",
+    "answer": "collision"
+  },
+  {
+    "question": "[Class] What is A class?",
+    "answer": "a blueprint for creating objects"
+  },
+  {
+    "question": "[Class] Fill in the blank: A class is a _____ for creating objects.",
+    "answer": "blueprint"
+  },
+  {
+    "question": "[Object] What is An object?",
+    "answer": "an instance of a class"
+  },
+  {
+    "question": "[Object] Fill in the blank: An object is an _____ of a class.",
+    "answer": "instance"
+  },
+  {
+    "question": "[Constructor] What is A constructor?",
+    "answer": "a special method used to create an object. A constructor belongs inside the class, not inside the main method"
+  },
+  {
+    "question": "[Constructor] Fill in the blank: A _____ is a special method used to create an object.",
+    "answer": "constructor"
+  },
+  {
+    "question": "[Constructor] Fill in the blank: A _____ belongs inside the class, not inside the main method.",
+    "answer": "constructor"
+  },
+  {
+    "question": "[Instance Variable] What is An instance variable?",
+    "answer": "a variable that belongs to an object"
+  },
+  {
+    "question": "[Instance Variable] Fill in the blank: An _____ variable is a variable that belongs to an object.",
+    "answer": "instance"
+  },
+  {
+    "question": "[Method] What is A method?",
+    "answer": "an action or behavior that a class can perform"
+  },
+  {
+    "question": "[Method] Fill in the blank: A method is an action or _____ that a class can perform.",
+    "answer": "behavior"
+  },
+  {
+    "question": "[This] What is The word \u201cthis\u201d?",
+    "answer": "the current object"
+  },
+  {
+    "question": "[This] Fill in the blank: The word \u201cthis\u201d refers to the _____ object.",
+    "answer": "current"
+  },
+  {
+    "question": "[Exception] What is An exception?",
+    "answer": "an error that happens while a program is running"
+  },
+  {
+    "question": "[Exception] Fill in the blank: An _____ is an error that happens while a program is running.",
+    "answer": "exception"
+  },
+  {
+    "question": "[NullPointerException] Fill in the blank: This happens when you try to use _____ that is null.",
+    "answer": "something"
+  },
+  {
+    "question": "[ArrayIndexOutOfBoundsException] Fill in the blank: This _____ when you try to access an invalid array index.",
+    "answer": "happens"
+  },
+  {
+    "question": "[Array vs ArrayList] Fill in the blank: An _____ can grow and shrink.",
+    "answer": "ArrayList"
+  },
+  {
+    "question": "[ArrayList vs Linked List] What is An ArrayList?",
+    "answer": "better for fast access by index. A linked list is better for adding and removing nodes when you already know the position"
+  },
+  {
+    "question": "[ArrayList vs Linked List] Fill in the blank: An _____ is better for fast access by index.",
+    "answer": "ArrayList"
+  },
+  {
+    "question": "[ArrayList vs Linked List] Fill in the blank: A linked list is better for adding and _____ nodes when you already know the position.",
+    "answer": "removing"
+  },
+  {
+    "question": "[Stack vs Queue] What is A stack?",
+    "answer": "Last In, First Out. A queue is First In, First Out"
+  },
+  {
+    "question": "[Stack vs Queue] Fill in the blank: A stack is _____, First Out.",
+    "answer": "Last In"
+  },
+  {
+    "question": "[Stack vs Queue] Fill in the blank: A queue is _____, First Out.",
+    "answer": "First In"
+  },
+  {
+    "question": "[Queue vs Priority Queue] Fill in the blank: A queue _____ items in the order they arrived.",
+    "answer": "removes"
+  },
+  {
+    "question": "[Queue vs Priority Queue] Fill in the blank: A priority queue removes items based on _____.",
+    "answer": "importance"
+  },
+  {
+    "question": "[Tree vs Linked List] What is A linked list?",
+    "answer": "one chain of nodes. A tree branches into parent and child nodes"
+  },
+  {
+    "question": "[Tree vs Linked List] Fill in the blank: A _____ list is one chain of nodes.",
+    "answer": "linked"
+  },
+  {
+    "question": "[Tree vs Linked List] Fill in the blank: A tree _____ into parent and child nodes.",
+    "answer": "branches"
+  },
+  {
+    "question": "[HashMap vs ArrayList] Fill in the blank: A _____ uses keys to find values.",
+    "answer": "HashMap"
+  },
+  {
+    "question": "[HashMap vs ArrayList] Fill in the blank: An _____ uses index positions.",
+    "answer": "ArrayList"
+  },
+  {
+    "question": "[Big-O Quick Table] What is Array access by index?",
+    "answer": "O(1)"
+  },
+  {
+    "question": "[Big-O Quick Table] What is Array search?",
+    "answer": "O(n)"
+  },
+  {
+    "question": "[Big-O Quick Table] What is ArrayList get by index?",
+    "answer": "O(1)"
+  },
+  {
+    "question": "[Big-O Quick Table] What is ArrayList search?",
+    "answer": "O(n)"
+  },
+  {
+    "question": "[Big-O Quick Table] What is Linked list search?",
+    "answer": "O(n)"
+  },
+  {
+    "question": "[Big-O Quick Table] What is Stack push?",
+    "answer": "O(1)"
+  },
+  {
+    "question": "[Big-O Quick Table] What is Stack pop?",
+    "answer": "O(1)"
+  },
+  {
+    "question": "[Big-O Quick Table] What is Queue enqueue?",
+    "answer": "O(1)"
+  },
+  {
+    "question": "[Big-O Quick Table] What is Queue dequeue?",
+    "answer": "O(1)"
+  },
+  {
+    "question": "[Big-O Quick Table] What is Linear search?",
+    "answer": "O(n)"
+  },
+  {
+    "question": "[Big-O Quick Table] What is Binary search?",
+    "answer": "O(log n)"
+  },
+  {
+    "question": "[Big-O Quick Table] What is Bubble sort?",
+    "answer": "O(n\u00b2)"
+  },
+  {
+    "question": "[Exam Reminders] What is If you generate every pair of items, it?",
+    "answer": "usually O(n\u00b2)"
+  },
+  {
+    "question": "[Exam Reminders] What is Arrays?",
+    "answer": "fixed size"
+  },
+  {
+    "question": "[Exam Reminders] Fill in the blank: If you see one loop that runs n times, it is _____ O(n).",
+    "answer": "usually"
+  },
+  {
+    "question": "[Exam Reminders] Fill in the blank: If you see nested loops where both depend on n, it is _____ O(n\u00b2).",
+    "answer": "usually"
+  },
+  {
+    "question": "[Exam Reminders] Fill in the blank: If the _____ gets cut in half each step, it is usually O(log n).",
+    "answer": "problem"
+  },
+  {
+    "question": "[Exam Reminders] Fill in the blank: If you _____ every pair of items, it is usually O(n\u00b2).",
+    "answer": "generate"
+  },
+  {
+    "question": "[Exam Reminders] Fill in the blank: If each team plays every other team once, the _____ of games is n(n - 1) / 2.",
+    "answer": "number"
+  },
+  {
+    "question": "[Exam Reminders] Fill in the blank: If each team plays every other team twice, the _____ of games is n(n - 1).",
+    "answer": "number"
+  },
+  {
+    "question": "[Exam Reminders] Fill in the blank: A _____ queue removes by priority.",
+    "answer": "priority"
+  },
+  {
+    "question": "[Exam Reminders] Fill in the blank: A binary search tree sends _____ values left and larger values right.",
+    "answer": "smaller"
+  }
+]
